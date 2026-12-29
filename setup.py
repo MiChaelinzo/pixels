@@ -73,7 +73,7 @@ setup(
     package_data={"databricks": ["pixels/resources/*"]},
     extras_require={
         "dev": [
-            "pyspark==3.4.1",
+            "pyspark==3.5.8",
             "databricks-connect==14.3.2",
             "databricks-sdk==0.28.0",
             "autoflake",
